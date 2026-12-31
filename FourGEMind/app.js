@@ -51,12 +51,12 @@ function contact(){
  <button>Send request <span>→</span></button><small>Demo form. No details are sent or saved.</small></form>`)
  $('form').onsubmit=e=>{
  e.preventDefault()
- show(`<div class="success" role="status"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="36"/><path d="M23 41l12 12 23-25"/></svg><h2 id="title">Request sent!</h2><p>This is a demo. To reach FourGEMind directly, email <a href="mailto:support@fourgemind.com">support@fourgemind.com</a>.</p><button id="done">Done</button></div>`)
+ show(`<div class="success" role="status"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="36"/><path d="M23 41l12 12 23-25"/></svg><h2 id="title">Request sent!</h2><p>This is a demo. To reach FourGEMind directly, email <a href="mailto:support@fourgemind.in">support@fourgemind.in</a>.</p><button id="done">Done</button></div>`)
  $('#done').onclick=close
  }
 }
 const pages={
- careers:['Careers','Interested in working with FourGEMind? Email support@fourgemind.com with your area of expertise and the role you are looking for.'],
+ careers:['Careers','Interested in working with FourGEMind? Email support@fourgemind.in with your area of expertise and the role you are looking for.'],
  privacy:['Privacy Policy','This preview checks form entries in your browser. It does not submit them to a server, save them in browser storage or use analytics cookies. If you call or email us directly, you share your contact information with FourGEMind.'],
  terms:['Terms & Conditions','Course outlines are for information only. Confirm availability, fees, schedules and certification providers with FourGEMind before enrolling. This website does not accept payments or complete enrolment.']
 }
