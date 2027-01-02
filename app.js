@@ -42,22 +42,12 @@ $('.close').onclick=close
 modal.oncancel=e=>{e.preventDefault();close()}
 modal.onclick=e=>{if(e.target===modal)close()}
 function contact(){
- show(`<h2 id="title">Contact Us</h2><p>Ask about a course or talk to an advisor.</p>
- <form><label>Full name<input required pattern=".*\\S.*" maxlength="90" autocomplete="name" placeholder="Your name"></label>
- <label>Email address<input required type="email" autocomplete="email" placeholder="you@example.com"></label>
- <label>Phone number<input type="tel" autocomplete="tel" required pattern="(?=(?:[^0-9]*[0-9]){7,15}[^0-9]*$)[+0-9 \\(\\)\\-]+" placeholder="+91 00000 00000"></label>
- <label>Program of interest<select><option>General enquiry</option>${courses.map(([t,c],i)=>`<option ${selected===i?'selected':''}>${t} · ${c}</option>`).join('')}</select></label>
- <label>Message (optional)<textarea rows="2" maxlength="1200" placeholder="How can we help?"></textarea></label>
- <button>Send request <span>→</span></button><small>Demo form. No details are sent or saved.</small></form>`)
- $('form').onsubmit=e=>{
- e.preventDefault()
- show(`<div class="success" role="status"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="36"/><path d="M23 41l12 12 23-25"/></svg><h2 id="title">Request sent!</h2><p>This is a demo. To reach FourGEMind directly, email <a href="mailto:support@fourgemind.in">support@fourgemind.in</a>.</p><button id="done">Done</button></div>`)
+ show(`<div class="success" role="status"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="36"/><path d="M23 41l12 12 23-25"/></svg><h2 id="title">Contact FourGEMind</h2><p>Reach our team directly by email or phone.</p><p class="contact-details"><a href="mailto:support@fourgemind.in">support@fourgemind.in</a><br><a href="tel:+919912048002">+91 99120 48002</a></p><button id="done">Close</button></div>`)
  $('#done').onclick=close
- }
 }
 const pages={
  careers:['Careers','Interested in working with FourGEMind? Email support@fourgemind.in with your area of expertise and the role you are looking for.'],
- privacy:['Privacy Policy','This preview checks form entries in your browser. It does not submit them to a server, save them in browser storage or use analytics cookies. If you call or email us directly, you share your contact information with FourGEMind.'],
+ privacy:['Privacy Policy','This website does not submit or save information from the contact popup. If you call or email us directly, you share your contact information with FourGEMind.'],
  terms:['Terms & Conditions','Course outlines are for information only. Confirm availability, fees, schedules and certification providers with FourGEMind before enrolling. This website does not accept payments or complete enrolment.']
 }
 function route(){
